@@ -1,0 +1,742 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        12/11/2026  16:50:39  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+D:\KELLC51\C51\BIN\BL51.EXE STARTUP.obj, 智能家居监控系统.obj TO 智能家居监控系统 RAMSIZE (256)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  STARTUP.obj (?C_STARTUP)
+  智能家居监控系统.obj (_悄_家居监控系统)
+  D:\KELLC51\C51\LIB\C51S.LIB (?C_INIT)
+  D:\KELLC51\C51\LIB\C51S.LIB (?C?CLDPTR)
+  D:\KELLC51\C51\LIB\C51S.LIB (?C?CSTPTR)
+  D:\KELLC51\C51\LIB\C51S.LIB (?C?IMUL)
+
+
+LINK MAP OF MODULE:  智能家居监控系统 (?C_STARTUP)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     000EH     UNIT         ?DT?_悄_家居监控系统
+                    0016H     000AH                  *** GAP ***
+            BIT     0020H.0   0000H.3   UNIT         ?BI?_悄_家居监控系统
+            BIT     0020H.3   0000H.3   UNIT         _BIT_GROUP_
+                    0020H.6   0000H.2                *** GAP ***
+            DATA    0021H     000BH     UNIT         _DATA_GROUP_
+            IDATA   002CH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     0008H                  *** GAP ***
+            CODE    000BH     0003H     ABSOLUTE     
+                    000EH     07F2H                  *** GAP ***
+            CODE    0800H     0120H     UNIT         ?PR?MAIN?_悄_家居监控系统
+            CODE    0920H     00F6H     UNIT         ?PR?_DHT11_READ?_悄_家居监控系统
+            CODE    0A16H     008CH     UNIT         ?C_C51STARTUP
+            CODE    0AA2H     007FH     UNIT         ?PR?UART_REPORT?_悄_家居监控系统
+            CODE    0B21H     007CH     UNIT         ?PR?SHOW?_悄_家居监控系统
+            CODE    0B9DH     005EH     UNIT         ?PR?_STEP_ONE?_悄_家居监控系统
+            CODE    0BFBH     0046H     UNIT         ?CO?_悄_家居监控系统
+            CODE    0C41H     003EH     UNIT         ?PR?LCD_INIT?_悄_家居监控系统
+            CODE    0C7FH     003DH     UNIT         ?C?LIB_CODE
+            CODE    0CBCH     0036H     UNIT         ?PR?_ADC0808_READ?_悄_家居监控系统
+            CODE    0CF2H     0033H     UNIT         ?PR?_STEP_RUN?_悄_家居监控系统
+            CODE    0D25H     0031H     UNIT         ?PR?INIT?_悄_家居监控系统
+            CODE    0D56H     0030H     UNIT         ?PR?_LCD_NIB?_悄_家居监控系统
+            CODE    0D86H     0029H     UNIT         ?C_INITSEG
+            CODE    0DAFH     0027H     UNIT         ?PR?_DELAY_MS?_悄_家居监控系统
+            CODE    0DD6H     0025H     UNIT         ?PR?_LCD_PUTS?_悄_家居监控系统
+            CODE    0DFBH     0025H     UNIT         ?PR?_UART_STR?_悄_家居监控系统
+            CODE    0E20H     001FH     UNIT         ?PR?_LCD_NUM2?_悄_家居监控系统
+            CODE    0E3FH     001FH     UNIT         ?PR?_BEEP?_悄_家居监控系统
+            CODE    0E5EH     001FH     UNIT         ?PR?_UART_NUM2?_悄_家居监控系统
+            CODE    0E7DH     0018H     UNIT         ?PR?_ADC_PCT?_悄_家居监控系统
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 2
+
+
+            CODE    0E95H     0011H     UNIT         ?PR?_DELAY_X10US?_悄_家居监控系统
+            CODE    0EA6H     0011H     UNIT         ?PR?_LCD_CMD?_悄_家居监控系统
+            CODE    0EB7H     000FH     UNIT         ?PR?RELAY_SET?_悄_家居监控系统
+            CODE    0EC6H     000FH     UNIT         ?PR?_LCD_DAT?_悄_家居监控系统
+            CODE    0ED5H     000FH     UNIT         ?PR?_LCD_GOTO?_悄_家居监控系统
+            CODE    0EE4H     000BH     UNIT         ?PR?LCD_RS?_悄_家居监控系统
+            CODE    0EEFH     0009H     UNIT         ?PR?STEP_OFF?_悄_家居监控系统
+            CODE    0EF8H     0008H     UNIT         ?PR?_UART_TX?_悄_家居监控系统
+            CODE    0F00H     0007H     UNIT         ?PR?DHT_LOW?_悄_家居监控系统
+            CODE    0F07H     0007H     UNIT         ?PR?DHT_FREE?_悄_家居监控系统
+            CODE    0F0EH     0003H     UNIT         ?PR?TIMER0_ISR?_悄_家居监控系统
+
+
+
+OVERLAY MAP OF MODULE:   智能家居监控系统 (?C_STARTUP)
+
+
+SEGMENT                                       BIT_GROUP          DATA_GROUP 
+  +--> CALLED SEGMENT                      START    LENGTH     START    LENGTH
+------------------------------------------------------------------------------
+?C_C51STARTUP                              -----    -----      -----    -----
+  +--> ?PR?MAIN?_悄_家居监控系统
+  +--> ?C_INITSEG
+
+?PR?MAIN?_悄_家居监控系统                  0020H.3  0000H.2    0021H    0004H
+  +--> ?PR?INIT?_悄_家居监控系统
+  +--> ?PR?_LCD_GOTO?_悄_家居监控系统
+  +--> ?CO?_悄_家居监控系统
+  +--> ?PR?_LCD_PUTS?_悄_家居监控系统
+  +--> ?PR?_ADC_PCT?_悄_家居监控系统
+  +--> ?PR?_ADC0808_READ?_悄_家居监控系统
+  +--> ?PR?_DHT11_READ?_悄_家居监控系统
+  +--> ?PR?_DELAY_MS?_悄_家居监控系统
+  +--> ?PR?RELAY_SET?_悄_家居监控系统
+  +--> ?PR?SHOW?_悄_家居监控系统
+  +--> ?PR?UART_REPORT?_悄_家居监控系统
+  +--> ?PR?_STEP_RUN?_悄_家居监控系统
+  +--> ?PR?STEP_OFF?_悄_家居监控系统
+  +--> ?PR?_BEEP?_悄_家居监控系统
+
+?PR?INIT?_悄_家居监控系统                  -----    -----      -----    -----
+  +--> ?PR?RELAY_SET?_悄_家居监控系统
+  +--> ?PR?STEP_OFF?_悄_家居监控系统
+  +--> ?PR?LCD_INIT?_悄_家居监控系统
+
+?PR?RELAY_SET?_悄_家居监控系统             0020H.5  0000H.1    -----    -----
+
+?PR?LCD_INIT?_悄_家居监控系统              -----    -----      -----    -----
+  +--> ?PR?_DELAY_MS?_悄_家居监控系统
+  +--> ?PR?LCD_RS?_悄_家居监控系统
+  +--> ?PR?_LCD_NIB?_悄_家居监控系统
+  +--> ?PR?_LCD_CMD?_悄_家居监控系统
+
+?PR?_DELAY_MS?_悄_家居监控系统             -----    -----      -----    -----
+  +--> ?PR?_LCD_NIB?_悄_家居监控系统
+
+?PR?LCD_RS?_悄_家居监控系统                0020H.5  0000H.1    -----    -----
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 3
+
+
+
+?PR?_LCD_CMD?_悄_家居监控系统              -----    -----      -----    -----
+  +--> ?PR?LCD_RS?_悄_家居监控系统
+  +--> ?PR?_LCD_NIB?_悄_家居监控系统
+  +--> ?PR?_DELAY_MS?_悄_家居监控系统
+
+?PR?_LCD_GOTO?_悄_家居监控系统             -----    -----      -----    -----
+  +--> ?PR?_LCD_CMD?_悄_家居监控系统
+
+?PR?_LCD_PUTS?_悄_家居监控系统             -----    -----      0025H    0003H
+  +--> ?PR?_LCD_DAT?_悄_家居监控系统
+
+?PR?_LCD_DAT?_悄_家居监控系统              -----    -----      -----    -----
+  +--> ?PR?LCD_RS?_悄_家居监控系统
+  +--> ?PR?_LCD_NIB?_悄_家居监控系统
+  +--> ?PR?_DELAY_X10US?_悄_家居监控系统
+
+?PR?_ADC_PCT?_悄_家居监控系统              -----    -----      -----    -----
+  +--> ?PR?_ADC0808_READ?_悄_家居监控系统
+
+?PR?_ADC0808_READ?_悄_家居监控系统         -----    -----      -----    -----
+  +--> ?PR?_DELAY_X10US?_悄_家居监控系统
+
+?PR?_DHT11_READ?_悄_家居监控系统           -----    -----      0025H    0007H
+  +--> ?PR?DHT_LOW?_悄_家居监控系统
+  +--> ?PR?_DELAY_MS?_悄_家居监控系统
+  +--> ?PR?DHT_FREE?_悄_家居监控系统
+  +--> ?PR?_DELAY_X10US?_悄_家居监控系统
+
+?PR?SHOW?_悄_家居监控系统                  -----    -----      -----    -----
+  +--> ?PR?_LCD_GOTO?_悄_家居监控系统
+  +--> ?CO?_悄_家居监控系统
+  +--> ?PR?_LCD_PUTS?_悄_家居监控系统
+  +--> ?PR?_LCD_NUM2?_悄_家居监控系统
+  +--> ?PR?_LCD_DAT?_悄_家居监控系统
+
+?PR?_LCD_NUM2?_悄_家居监控系统             -----    -----      -----    -----
+  +--> ?PR?_LCD_DAT?_悄_家居监控系统
+
+?PR?UART_REPORT?_悄_家居监控系统           -----    -----      -----    -----
+  +--> ?CO?_悄_家居监控系统
+  +--> ?PR?_UART_STR?_悄_家居监控系统
+  +--> ?PR?_UART_NUM2?_悄_家居监控系统
+  +--> ?PR?_UART_TX?_悄_家居监控系统
+
+?PR?_UART_STR?_悄_家居监控系统             -----    -----      0025H    0003H
+  +--> ?PR?_UART_TX?_悄_家居监控系统
+
+?PR?_UART_NUM2?_悄_家居监控系统            -----    -----      -----    -----
+  +--> ?PR?_UART_TX?_悄_家居监控系统
+
+?PR?_STEP_RUN?_悄_家居监控系统             0020H.5  0000H.1    -----    -----
+  +--> ?PR?_STEP_ONE?_悄_家居监控系统
+  +--> ?PR?_DELAY_MS?_悄_家居监控系统
+
+?PR?_BEEP?_悄_家居监控系统                 -----    -----      -----    -----
+  +--> ?PR?_DELAY_X10US?_悄_家居监控系统
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 4
+
+
+
+
+
+SYMBOL TABLE OF MODULE:  智能家居监控系统 (?C_STARTUP)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        ?C_STARTUP
+  C:0A16H         SEGMENT       ?C_C51STARTUP
+  I:002CH         SEGMENT       ?STACK
+  C:0000H         PUBLIC        ?C_STARTUP
+  D:00E0H         SYMBOL        ACC
+  D:00F0H         SYMBOL        B
+  D:0083H         SYMBOL        DPH
+  D:0082H         SYMBOL        DPL
+  N:0000H         SYMBOL        IBPSTACK
+  N:0100H         SYMBOL        IBPSTACKTOP
+  N:0080H         SYMBOL        IDATALEN
+  C:0A19H         SYMBOL        IDATALOOP
+  N:0000H         SYMBOL        PBPSTACK
+  N:0000H         SYMBOL        PBPSTACKTOP
+  N:0000H         SYMBOL        PDATALEN
+  N:0000H         SYMBOL        PDATASTART
+  N:0000H         SYMBOL        PPAGE
+  N:0000H         SYMBOL        PPAGEENABLE
+  D:00A0H         SYMBOL        PPAGE_SFR
+  D:0081H         SYMBOL        SP
+  C:0A16H         SYMBOL        STARTUP1
+  N:0000H         SYMBOL        XBPSTACK
+  N:0000H         SYMBOL        XBPSTACKTOP
+  N:0000H         SYMBOL        XDATALEN
+  N:0000H         SYMBOL        XDATASTART
+  C:0000H         LINE#         92
+  C:0A16H         LINE#         99
+  C:0A18H         LINE#         100
+  C:0A19H         LINE#         101
+  C:0A1AH         LINE#         102
+  C:0A1CH         LINE#         151
+  C:0A1FH         LINE#         155
+  -------         ENDMOD        ?C_STARTUP
+
+  -------         MODULE        _悄_家居监控系统
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  B:0090H.6       PUBLIC        M2
+  B:0090H.7       PUBLIC        M3
+  D:0080H         PUBLIC        P0
+  B:00B0H.5       PUBLIC        M4
+  B:0090H.1       PUBLIC        ADC_EOC
+  D:0090H         PUBLIC        P1
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  B:0090H.2       PUBLIC        ADC_CLK
+  C:0F0EH         PUBLIC        timer0_isr
+  B:00A8H.7       PUBLIC        EA
+  B:00B0H.3       PUBLIC        L_CLK
+  C:0EF8H         PUBLIC        _uart_tx
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 5
+
+
+  B:0020H.0       PUBLIC        armed
+  D:00A8H         PUBLIC        IE
+  C:0E20H         PUBLIC        _lcd_num2
+  D:00B8H         PUBLIC        IP
+  D:0008H         PUBLIC        light
+  B:0080H.6       PUBLIC        DHT_DAT
+  B:00B0H.6       PUBLIC        BEEP
+  B:0098H.1       PUBLIC        TI
+  C:0E3FH         PUBLIC        _beep
+  D:0009H         PUBLIC        smoke
+  C:0E5EH         PUBLIC        _uart_num2
+  C:0920H         PUBLIC        _dht11_read
+  C:0800H         PUBLIC        main
+  D:0099H         PUBLIC        SBUF
+  D:0098H         PUBLIC        SCON
+  D:000AH         PUBLIC        humi
+  D:0089H         PUBLIC        TMOD
+  D:0088H         PUBLIC        TCON
+  C:0D25H         PUBLIC        init
+  C:0E95H         PUBLIC        _delay_x10us
+  D:000BH         PUBLIC        temp
+  B:0090H.0       PUBLIC        ADC_START
+  D:000CH         PUBLIC        gas
+  C:0AA2H         PUBLIC        uart_report
+  C:0B21H         PUBLIC        show
+  C:0F07H         PUBLIC        dht_free
+  D:000DH         PUBLIC        ntc
+  B:00A8H.1       PUBLIC        ET0
+  C:0EA6H         PUBLIC        _lcd_cmd
+  C:0C41H         PUBLIC        lcd_init
+  D:008CH         PUBLIC        TH0
+  D:008DH         PUBLIC        TH1
+  C:0EB7H         PUBLIC        relay_set
+  C:0EC6H         PUBLIC        _lcd_dat
+  C:0D62H         PUBLIC        _lcd_nib
+  C:0ED5H         PUBLIC        _lcd_goto
+  D:008AH         PUBLIC        TL0
+  D:008BH         PUBLIC        TL1
+  C:0E80H         PUBLIC        _adc_pct
+  C:0DB8H         PUBLIC        _delay_ms
+  B:00B0H.7       PUBLIC        LED
+  B:0088H.4       PUBLIC        TR0
+  B:0088H.6       PUBLIC        TR1
+  C:0EEFH         PUBLIC        step_off
+  D:000EH         SYMBOL        p0_sh
+  C:0B9DH         PUBLIC        _step_one
+  C:0DD6H         PUBLIC        _lcd_puts
+  D:000FH         PUBLIC        step_idx
+  D:00C8H         PUBLIC        T2CON
+  B:00B0H.2       PUBLIC        KEY
+  B:0090H.3       PUBLIC        ADC_A
+  B:0090H.4       PUBLIC        ADC_B
+  D:0010H         PUBLIC        dht_err
+  D:0011H         PUBLIC        dht_raw
+  B:0020H.1       PUBLIC        fan_on
+  C:0CF2H         PUBLIC        _step_run
+  C:0F00H         PUBLIC        dht_low
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 6
+
+
+  C:0DFBH         PUBLIC        _uart_str
+  C:0CBCH         PUBLIC        _adc0808_read
+  C:0EE4H         PUBLIC        lcd_rs
+  D:00D0H         PUBLIC        PSW
+  B:0020H.2       PUBLIC        dht_ok
+  B:0090H.5       PUBLIC        M1
+  -------         PROC          _DELAY_X10US
+  D:0007H         SYMBOL        n
+  C:0E95H         LINE#         104
+  C:0E95H         LINE#         105
+  C:0E95H         LINE#         106
+  C:0E9BH         LINE#         107
+  C:0E9FH         LINE#         108
+  C:0EA3H         LINE#         109
+  C:0EA5H         LINE#         110
+  -------         ENDPROC       _DELAY_X10US
+  C:0DB1H         SYMBOL        L?0152
+  -------         PROC          L?0151
+  -------         ENDPROC       L?0151
+  C:0DB1H         SYMBOL        L?0152
+  -------         PROC          _DELAY_MS
+  D:0006H         SYMBOL        ms
+  -------         DO            
+  D:0004H         SYMBOL        i
+  -------         ENDDO         
+  C:0DB8H         LINE#         112
+  C:0DB8H         LINE#         113
+  C:0DB8H         LINE#         115
+  C:0DC2H         LINE#         116
+  C:0DD5H         LINE#         117
+  C:0DD5H         LINE#         118
+  -------         ENDPROC       _DELAY_MS
+  -------         PROC          RELAY_SET
+  B:0020H.5       SYMBOL        on
+  C:0EB7H         LINE#         121
+  C:0EB7H         LINE#         122
+  C:0EB7H         LINE#         123
+  C:0EBFH         LINE#         124
+  C:0EC2H         LINE#         125
+  C:0EC5H         LINE#         126
+  -------         ENDPROC       RELAY_SET
+  -------         PROC          DHT_LOW
+  C:0F00H         LINE#         128
+  -------         ENDPROC       DHT_LOW
+  -------         PROC          DHT_FREE
+  C:0F07H         LINE#         129
+  -------         ENDPROC       DHT_FREE
+  -------         PROC          LCD_RS
+  B:0020H.5       SYMBOL        d
+  C:0EE4H         LINE#         135
+  C:0EE4H         LINE#         136
+  C:0EE4H         LINE#         137
+  C:0EEBH         LINE#         138
+  C:0EEEH         LINE#         139
+  -------         ENDPROC       LCD_RS
+  -------         PROC          L?0150
+  -------         ENDPROC       L?0150
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 7
+
+
+  -------         PROC          _LCD_NIB
+  D:0007H         SYMBOL        n
+  C:0D62H         LINE#         141
+  C:0D62H         LINE#         142
+  C:0D62H         LINE#         143
+  C:0D71H         LINE#         144
+  C:0D73H         LINE#         145
+  C:0D79H         LINE#         146
+  C:0D7DH         LINE#         147
+  C:0D83H         LINE#         148
+  C:0D85H         LINE#         149
+  -------         ENDPROC       _LCD_NIB
+  -------         PROC          _LCD_CMD
+  D:0006H         SYMBOL        c
+  C:0EA6H         LINE#         151
+  C:0EA8H         LINE#         152
+  C:0EA8H         LINE#         153
+  C:0EADH         LINE#         154
+  C:0EADH         LINE#         155
+  C:0EB0H         LINE#         156
+  -------         ENDPROC       _LCD_CMD
+  -------         PROC          _LCD_DAT
+  D:0006H         SYMBOL        d
+  C:0EC6H         LINE#         159
+  C:0EC8H         LINE#         160
+  C:0EC8H         LINE#         161
+  C:0ECDH         LINE#         162
+  C:0ECDH         LINE#         163
+  C:0ED0H         LINE#         164
+  -------         ENDPROC       _LCD_DAT
+  -------         PROC          LCD_INIT
+  C:0C41H         LINE#         167
+  C:0C41H         LINE#         168
+  C:0C41H         LINE#         169
+  C:0C48H         LINE#         170
+  C:0C4DH         LINE#         171
+  C:0C59H         LINE#         172
+  C:0C5CH         LINE#         173
+  C:0C5FH         LINE#         174
+  C:0C64H         LINE#         175
+  C:0C69H         LINE#         176
+  C:0C6EH         LINE#         177
+  C:0C73H         LINE#         178
+  C:0C78H         LINE#         179
+  -------         ENDPROC       LCD_INIT
+  -------         PROC          _LCD_GOTO
+  D:0007H         SYMBOL        row
+  D:0005H         SYMBOL        col
+  C:0ED5H         LINE#         182
+  C:0ED5H         LINE#         183
+  C:0ED5H         LINE#         184
+  -------         ENDPROC       _LCD_GOTO
+  -------         PROC          _LCD_PUTS
+  D:0025H         SYMBOL        s
+  C:0DD6H         LINE#         187
+  C:0DDCH         LINE#         188
+  C:0DDCH         LINE#         189
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 8
+
+
+  C:0DFAH         LINE#         190
+  -------         ENDPROC       _LCD_PUTS
+  -------         PROC          _LCD_NUM2
+  D:0005H         SYMBOL        v
+  -------         DO            
+  D:0007H         SYMBOL        n
+  -------         ENDDO         
+  C:0E20H         LINE#         192
+  C:0E22H         LINE#         193
+  C:0E22H         LINE#         194
+  C:0E24H         LINE#         195
+  C:0E31H         LINE#         196
+  C:0E38H         LINE#         197
+  -------         ENDPROC       _LCD_NUM2
+  -------         PROC          _ADC0808_READ
+  D:0007H         SYMBOL        ch
+  -------         DO            
+  D:0007H         SYMBOL        v
+  D:0006H         SYMBOL        t
+  -------         ENDDO         
+  C:0CBCH         LINE#         204
+  C:0CBCH         LINE#         205
+  C:0CBCH         LINE#         209
+  C:0CC0H         LINE#         210
+  C:0CC6H         LINE#         212
+  C:0CC8H         LINE#         213
+  C:0CCDH         LINE#         214
+  C:0CCFH         LINE#         216
+  C:0CD3H         LINE#         217
+  C:0CDFH         LINE#         218
+  C:0CE3H         LINE#         219
+  C:0CEFH         LINE#         221
+  C:0CF1H         LINE#         222
+  C:0CF1H         LINE#         223
+  -------         ENDPROC       _ADC0808_READ
+  -------         PROC          L?0153
+  -------         ENDPROC       L?0153
+  -------         PROC          _ADC_PCT
+  D:0007H         SYMBOL        v
+  C:0E80H         LINE#         225
+  C:0E80H         LINE#         226
+  C:0E80H         LINE#         227
+  C:0E94H         LINE#         228
+  -------         ENDPROC       _ADC_PCT
+  -------         PROC          _DHT11_READ
+  D:0025H         SYMBOL        t
+  D:0028H         SYMBOL        h
+  -------         DO            
+  D:002BH         SYMBOL        i
+  D:0005H         SYMBOL        b
+  D:0004H         SYMBOL        cnt
+  D:0006H         SYMBOL        to
+  -------         ENDDO         
+  C:0920H         LINE#         267
+  C:0926H         LINE#         268
+  C:0926H         LINE#         272
+  C:0937H         LINE#         273
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 9
+
+
+  C:093AH         LINE#         275
+  C:093CH         LINE#         277
+  C:093FH         LINE#         278
+  C:0945H         LINE#         279
+  C:0948H         LINE#         280
+  C:094DH         LINE#         282
+  C:0951H         LINE#         283
+  C:095DH         LINE#         284
+  C:0966H         LINE#         286
+  C:096AH         LINE#         287
+  C:0976H         LINE#         288
+  C:097FH         LINE#         290
+  C:0983H         LINE#         291
+  C:098FH         LINE#         292
+  C:0998H         LINE#         294
+  C:099BH         LINE#         295
+  C:099DH         LINE#         296
+  C:09A1H         LINE#         297
+  C:09ADH         LINE#         298
+  C:09B8H         LINE#         300
+  C:09BAH         LINE#         301
+  C:09BDH         LINE#         302
+  C:09BEH         LINE#         303
+  C:09C4H         LINE#         305
+  C:09D1H         LINE#         306
+  C:09E0H         LINE#         307
+  C:09E4H         LINE#         308
+  C:09EBH         LINE#         310
+  C:09EDH         LINE#         312
+  C:09F9H         LINE#         313
+  C:09FCH         LINE#         314
+  C:09FEH         LINE#         315
+  C:09FEH         LINE#         317
+  C:0A09H         LINE#         318
+  C:0A14H         LINE#         319
+  C:0A15H         LINE#         320
+  -------         ENDPROC       _DHT11_READ
+  -------         PROC          STEP_OFF
+  C:0EEFH         LINE#         325
+  C:0EEFH         LINE#         326
+  C:0EEFH         LINE#         327
+  C:0EF7H         LINE#         328
+  -------         ENDPROC       STEP_OFF
+  -------         PROC          _STEP_ONE
+  D:0007H         SYMBOL        idx
+  C:0B9DH         LINE#         330
+  C:0B9DH         LINE#         331
+  C:0B9DH         LINE#         332
+  C:0BC1H         LINE#         333
+  C:0BC7H         LINE#         334
+  C:0BCDH         LINE#         335
+  C:0BD6H         LINE#         336
+  C:0BDCH         LINE#         337
+  C:0BE5H         LINE#         338
+  C:0BEEH         LINE#         339
+  C:0BF2H         LINE#         340
+  C:0BFAH         LINE#         341
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 10
+
+
+  C:0BFAH         LINE#         342
+  -------         ENDPROC       _STEP_ONE
+  -------         PROC          _STEP_RUN
+  D:0003H         SYMBOL        n
+  B:0020H.5       SYMBOL        dir
+  C:0CF2H         LINE#         344
+  C:0CF4H         LINE#         345
+  C:0CF4H         LINE#         346
+  C:0CFAH         LINE#         347
+  C:0D0BH         LINE#         348
+  C:0D16H         LINE#         349
+  C:0D1BH         LINE#         350
+  C:0D22H         LINE#         351
+  C:0D24H         LINE#         352
+  -------         ENDPROC       _STEP_RUN
+  -------         PROC          _BEEP
+  D:0004H         SYMBOL        n
+  C:0E3FH         LINE#         355
+  C:0E43H         LINE#         356
+  C:0E43H         LINE#         357
+  C:0E4DH         LINE#         358
+  C:0E54H         LINE#         359
+  C:0E5BH         LINE#         360
+  C:0E5DH         LINE#         361
+  -------         ENDPROC       _BEEP
+  -------         PROC          _UART_TX
+  D:0007H         SYMBOL        c
+  C:0EF8H         LINE#         364
+  C:0EF8H         LINE#         365
+  C:0EF8H         LINE#         366
+  C:0EFAH         LINE#         367
+  C:0EFDH         LINE#         368
+  C:0EFFH         LINE#         369
+  -------         ENDPROC       _UART_TX
+  -------         PROC          _UART_STR
+  D:0025H         SYMBOL        s
+  C:0DFBH         LINE#         371
+  -------         ENDPROC       _UART_STR
+  -------         PROC          _UART_NUM2
+  D:0006H         SYMBOL        v
+  -------         DO            
+  D:0007H         SYMBOL        n
+  -------         ENDDO         
+  C:0E5EH         LINE#         373
+  C:0E60H         LINE#         374
+  C:0E60H         LINE#         375
+  C:0E62H         LINE#         376
+  C:0E6FH         LINE#         377
+  C:0E76H         LINE#         378
+  -------         ENDPROC       _UART_NUM2
+  -------         PROC          UART_REPORT
+  C:0AA2H         LINE#         381
+  C:0AA2H         LINE#         382
+  C:0AA2H         LINE#         383
+  C:0AB0H         LINE#         384
+  C:0ABEH         LINE#         385
+  C:0ACCH         LINE#         386
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 11
+
+
+  C:0ADAH         LINE#         387
+  C:0AE8H         LINE#         388
+  C:0AF6H         LINE#         389
+  C:0B17H         LINE#         390
+  -------         ENDPROC       UART_REPORT
+  -------         PROC          TIMER0_ISR
+  C:0F0EH         LINE#         394
+  C:0F0EH         LINE#         396
+  C:0F10H         LINE#         397
+  -------         ENDPROC       TIMER0_ISR
+  -------         PROC          SHOW
+  C:0B21H         LINE#         400
+  C:0B21H         LINE#         401
+  C:0B21H         LINE#         402
+  C:0B27H         LINE#         403
+  C:0B30H         LINE#         404
+  C:0B33H         LINE#         405
+  C:0B38H         LINE#         406
+  C:0B3AH         LINE#         407
+  C:0B3FH         LINE#         408
+  C:0B47H         LINE#         409
+  C:0B47H         LINE#         410
+  C:0B50H         LINE#         411
+  C:0B63H         LINE#         412
+  C:0B6CH         LINE#         414
+  C:0B73H         LINE#         415
+  C:0B7CH         LINE#         416
+  C:0B81H         LINE#         417
+  C:0B8AH         LINE#         418
+  C:0B8FH         LINE#         419
+  C:0B98H         LINE#         420
+  -------         ENDPROC       SHOW
+  -------         PROC          INIT
+  C:0D25H         LINE#         424
+  C:0D25H         LINE#         425
+  C:0D25H         LINE#         426
+  C:0D28H         LINE#         427
+  C:0D2EH         LINE#         428
+  C:0D34H         LINE#         429
+  C:0D37H         LINE#         430
+  C:0D39H         LINE#         431
+  C:0D3BH         LINE#         432
+  C:0D3DH         LINE#         433
+  C:0D3FH         LINE#         435
+  C:0D44H         LINE#         436
+  C:0D46H         LINE#         437
+  C:0D48H         LINE#         438
+  C:0D4BH         LINE#         439
+  C:0D4DH         LINE#         440
+  C:0D51H         LINE#         441
+  C:0D53H         LINE#         443
+  -------         ENDPROC       INIT
+  -------         PROC          MAIN
+  -------         DO            
+  D:0021H         SYMBOL        alarm
+  D:0022H         SYMBOL        loop_cnt
+  D:0023H         SYMBOL        key_last
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 12
+
+
+  D:0024H         SYMBOL        dht_cnt
+  B:0020H.3       SYMBOL        trig
+  B:0020H.4       SYMBOL        relay_on
+  -------         ENDDO         
+  C:0800H         LINE#         447
+  C:0800H         LINE#         448
+  C:0800H         LINE#         449
+  C:0808H         LINE#         450
+  C:080CH         LINE#         452
+  C:080FH         LINE#         454
+  C:0815H         LINE#         455
+  C:081EH         LINE#         456
+  C:0825H         LINE#         458
+  C:0825H         LINE#         460
+  C:082CH         LINE#         461
+  C:0833H         LINE#         462
+  C:083DH         LINE#         463
+  C:0847H         LINE#         465
+  C:0850H         LINE#         466
+  C:0853H         LINE#         467
+  C:0865H         LINE#         468
+  C:0865H         LINE#         471
+  C:086DH         LINE#         472
+  C:0874H         LINE#         473
+  C:087CH         LINE#         474
+  C:0882H         LINE#         475
+  C:0886H         LINE#         476
+  C:0886H         LINE#         477
+  C:0886H         LINE#         480
+  C:0893H         LINE#         481
+  C:0895H         LINE#         482
+  C:08A5H         LINE#         483
+  C:08A7H         LINE#         484
+  C:08A7H         LINE#         485
+  C:08ABH         LINE#         486
+  C:08B1H         LINE#         487
+  C:08B7H         LINE#         490
+  C:08C5H         LINE#         491
+  C:08D1H         LINE#         492
+  C:08D8H         LINE#         495
+  C:08DBH         LINE#         496
+  C:08EAH         LINE#         499
+  C:08F6H         LINE#         500
+  C:08F9H         LINE#         502
+  C:08FDH         LINE#         503
+  C:08FFH         LINE#         504
+  C:0906H         LINE#         505
+  C:0908H         LINE#         506
+  C:090FH         LINE#         507
+  C:0912H         LINE#         508
+  C:0914H         LINE#         509
+  C:0916H         LINE#         510
+  C:091DH         LINE#         511
+  C:091DH         LINE#         512
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        _悄_家居监控系统
+
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/11/2026  16:50:39  PAGE 13
+
+
+  -------         MODULE        ?C?CLDPTR
+  C:0C7FH         PUBLIC        ?C?CLDPTR
+  -------         ENDMOD        ?C?CLDPTR
+
+  -------         MODULE        ?C?CSTPTR
+  C:0C98H         PUBLIC        ?C?CSTPTR
+  -------         ENDMOD        ?C?CSTPTR
+
+  -------         MODULE        ?C?IMUL
+  C:0CAAH         PUBLIC        ?C?IMUL
+  -------         ENDMOD        ?C?IMUL
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0659H BYTE (79%) *
+******************************************************************************
+
+Program Size: data=34.6 xdata=0 code=1815
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

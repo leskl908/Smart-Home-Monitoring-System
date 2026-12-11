@@ -1,0 +1,4 @@
+"STARTUP.obj",
+"智能家居监控系统.obj" 
+TO "智能家居监控系统" 
+RAMSIZE(256) 
